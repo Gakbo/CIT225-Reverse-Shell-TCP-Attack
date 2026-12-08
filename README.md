@@ -83,6 +83,8 @@ The IP addresses in the screenshots are private lab addresses, and the emails sh
 | **Project** | Type 1 — Reverse Shell TCP Remote Control Attack |
 | **Tools** | Kali Linux, msfvenom, Metasploit Framework, VirtualBox |
 | **Date** | April 2025 |
+| **Team** | Sajad Almatrood, Mohammed Khalil, Abdulaziz Alamer, Abdullah Alamri |
+| **Advisor** | Dr. Khawaja Shahzada Shahid |
 
 ---
 
