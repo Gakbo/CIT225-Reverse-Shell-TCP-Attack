@@ -8,7 +8,6 @@
 A university penetration-testing lab project that demonstrates a **reverse TCP shell** attack against a **Windows 10** target from a **Kali Linux** attacker, both running in an isolated VirtualBox lab. A Meterpreter payload is built with **msfvenom**, delivered over HTTP via a mock phishing email, and caught with a **Metasploit** `multi/handler`, followed by basic post-exploitation. The report ends with the defensive measures that stop this kind of attack.
 
 > 🎓 Type 1 project for **CIT-225: Introduction to Network Security and Penetration Testing**
-> 👥 Team: Sajad Almatrood, Mohammed Khalil, Abdulaziz Alamer, Abdullah Alamri · Advisor: Dr. Khawaja Shahzada Shahid
 
 > ⚠️ **For education only.** Everything here was done on the team's own isolated lab VMs with permission, as coursework. Running these techniques against systems you do not own or have written authorization to test is illegal. This repository is shared to document the exercise and, above all, to show how to **defend** against such attacks.
 
@@ -75,6 +74,15 @@ The IP addresses in the screenshots are private lab addresses, and the emails sh
 
 ---
 
+## 👥 Team
+
+- Sajad Almatrood
+- Mohammed Khalil
+- Abdulaziz Alamer
+- Abdullah Alamri
+
+---
+
 ## 📚 Course Information
 
 | | |
@@ -83,7 +91,6 @@ The IP addresses in the screenshots are private lab addresses, and the emails sh
 | **Project** | Type 1 — Reverse Shell TCP Remote Control Attack |
 | **Tools** | Kali Linux, msfvenom, Metasploit Framework, VirtualBox |
 | **Date** | April 2025 |
-| **Team** | Sajad Almatrood, Mohammed Khalil, Abdulaziz Alamer, Abdullah Alamri |
 | **Advisor** | Dr. Khawaja Shahzada Shahid |
 
 ---
